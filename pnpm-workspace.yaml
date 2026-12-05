@@ -32,4 +32,4 @@ allowBuilds:
   tree-sitter-bash: true
 
 minimumReleaseAgeExclude:
-  - '@blaxel/core@0.3.39'
+  - '@blaxel/core@0.3.42'
