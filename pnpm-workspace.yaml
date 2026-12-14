@@ -24,6 +24,7 @@ overrides:
   'minimatch@>=7.0.0 <11.0.8': '11.0.10'
   'ws@>=8.0.0 <8.23.0': 8.23.0
   'cross-spawn@>=7.0.0 <7.1.0': '7.1.1'
+  'protobufjs@>=7.0.0 <7.6.6': 7.6.6
 
 allowBuilds:
   '@google/genai': true
