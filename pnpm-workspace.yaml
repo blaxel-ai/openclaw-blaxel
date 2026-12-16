@@ -26,6 +26,7 @@ overrides:
   'ws@>=8.0.0 <8.23.0': 8.23.0
   'cross-spawn@>=7.0.0 <7.1.0': '7.1.1'
   'protobufjs@>=7.0.0 <7.6.6': 7.6.6
+  'semver@>=7.0.0 <7.8.6': 7.8.6
 
 allowBuilds:
   '@google/genai': true
