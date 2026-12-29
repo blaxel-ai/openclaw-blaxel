@@ -25,11 +25,11 @@ function findTarDir() {
 
 const dir = findTarDir();
 
-test("tar is resolved and at or past the patched 8.0.2", () => {
+test("tar is resolved and at or past the patched 8.1.4", () => {
 	assert.ok(dir, "tar must be present in the lockfile (pulled in by openclaw)");
 	const { version } = JSON.parse(readFileSync(join(realpathSync(dir), "package.json"), "utf8"));
 	const [maj, min, pat] = version.split(".").map(Number);
-	assert.ok(maj > 8 || (maj === 8 && (min > 0 || pat >= 2)), `tar ${version} is below 8.0.2 (GHSA-4pf9-5fpx-xmr6, GHSA-7c32-79xj-j3jp)`);
+	assert.ok(maj > 8 || (maj === 8 && (min > 1 || (min === 1 && pat >= 4))), `tar ${version} is below 8.1.4 (GHSA-4pf9-5fpx-xmr6, GHSA-7c32-79xj-j3jp, GHSA-q6pp-gp3x-fc7h)`);
 });
 
 test("extraction does not leave a symlink that resolves outside the extraction directory", async () => {
